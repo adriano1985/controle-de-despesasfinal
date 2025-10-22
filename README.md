@@ -1,0 +1,1 @@
+# Controle de Despesas Pro\n\nApp web para controle de despesas com suporte a despesas recorrentes e status pago/não pago.

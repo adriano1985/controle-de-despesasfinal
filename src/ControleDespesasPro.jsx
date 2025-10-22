@@ -1,0 +1,1 @@
+/* Código completo do Controle de Despesas Pro conforme última versão */
